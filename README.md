@@ -132,13 +132,6 @@ const me = {
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Youssef-mohamed-soc&theme=github_dark&utcOffset=2" width="48%">
 </p>
 
-<!--
-أضف الكارتين دول بعد ما يبقى عندك repos فيها كود:
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Youssef-mohamed-soc&theme=github_dark" width="48%">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Youssef-mohamed-soc&theme=github_dark" width="48%">
-</p>
--->  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Youssef-mohamed-soc&theme=dracula" width="48%">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Youssef-mohamed-soc&theme=dracula&utcOffset=2" width="48%">
-</p>
+
+
