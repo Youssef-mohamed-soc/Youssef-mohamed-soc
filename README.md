@@ -127,18 +127,18 @@ const me = {
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Youssef-mohamed-soc&show_icons=true&hide_border=false&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9&border_color=00ff9c" alt="stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Youssef-mohamed-soc&theme=dracula" width="95%">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Youssef-mohamed-soc&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakNum=00FF9C&sideNums=C9D1D9&currStreakLabel=00FF9C&sideLabels=C9D1D9&dates=8B949E&stroke=00FF9C&border=00FF9C" alt="streak">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Youssef-mohamed-soc&theme=dracula" width="48%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Youssef-mohamed-soc&theme=dracula" width="48%">
 </p>
 
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00ff9c&height=100&section=footer" alt="footer">
-</div>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Youssef-mohamed-soc&theme=dracula" width="48%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Youssef-mohamed-soc&theme=dracula&utcOffset=2" width="48%">
+</p>
