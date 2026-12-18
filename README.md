@@ -131,7 +131,7 @@ const me = {
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Youssef-mohamed-soc&show_icons=true&hide_border=false&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9&border_color=00ff9c" alt="stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9&border_color=00ff9c" alt="top langs">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Youssef-mohamed-soc&layout=compact&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9&border_color=00ff9c" alt="top langs">
 </p>
 
 <p align="center">
