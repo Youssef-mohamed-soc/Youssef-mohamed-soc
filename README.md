@@ -17,7 +17,7 @@
 
 ```js
 const me = {
-  handle: "YOUR_USERNAME",
+  handle: "Youssef mohamed hosney",
   role: "Cybersecurity Student",
   location: "Cairo, Egypt 🇪🇬",
 
@@ -44,21 +44,20 @@ const me = {
 <p>
   <a href="www.linkedin.com/in/yousef-hosnii-605916330"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://discord.com/users/YOUR_DISCORD_ID"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://tryhackme.com/p/YOUR_THM_USERNAME"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
-  <a href="https://tryhackme.com/p/yousefhosnii1515"><img src="https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box"></a>
+  <a href="mailto:yousefhosnii1515@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://tryhackme.com/p/yousefhosnii1515"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
 </p>
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Programming & Dev Tools
+
 <p>
   <img src="https://skillicons.dev/icons?i=py,c,cpp,bash,powershell,mysql,git,github,docker,vscode" alt="dev tools">
 </p>
 
-### 🐧 Operating Systems
+
 <p>
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali">
   <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu">
@@ -68,7 +67,7 @@ const me = {
   <img src="https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white" alt="VMware">
 </p>
 
-### 🌐 Network Security & Analysis
+
 <p>
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark">
   <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square" alt="Nmap">
@@ -82,7 +81,7 @@ const me = {
   <img src="https://img.shields.io/badge/iptables-E34F26?style=flat-square" alt="iptables">
 </p>
 
-### 🛡️ SOC, SIEM & Detection (Blue Team)
+
 <p>
   <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white" alt="Splunk">
   <img src="https://img.shields.io/badge/Wazuh-005571?style=flat-square" alt="Wazuh">
@@ -98,7 +97,7 @@ const me = {
   <img src="https://img.shields.io/badge/MITRE_ATT%26CK-B8002C?style=flat-square" alt="MITRE ATT&CK">
 </p>
 
-### 🔍 Threat Intel & Incident Response
+
 <p>
   <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=flat-square&logo=virustotal&logoColor=white" alt="VirusTotal">
   <img src="https://img.shields.io/badge/MISP-1C4E80?style=flat-square" alt="MISP">
@@ -110,7 +109,7 @@ const me = {
   <img src="https://img.shields.io/badge/Any.Run-00A3FF?style=flat-square" alt="Any.Run">
 </p>
 
-### ⚔️ Offensive Security & Vulnerability Assessment
+
 <p>
   <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite">
   <img src="https://img.shields.io/badge/Metasploit-2086C9?style=flat-square&logo=metasploit&logoColor=white" alt="Metasploit">
